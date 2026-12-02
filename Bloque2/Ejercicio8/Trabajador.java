@@ -14,7 +14,7 @@ public class Trabajador extends Thread{
             } catch (InterruptedException ex) {
                 System.getLogger(Trabajador.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
             }
-                    almacen1.eleminarProducto();
+                    almacen1.eliminarProducto();
         }
     }
 }

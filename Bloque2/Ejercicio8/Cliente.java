@@ -12,10 +12,10 @@ public class Cliente extends Thread{
 
     public void run(){
         while (true) { 
-            this.contador++;
+            
             String dato =("Producto " + this.contador +" de: " + this.nombre);
             this.almacen1.insertarProducto(dato);
-
+            this.contador++;
         }
         
         
